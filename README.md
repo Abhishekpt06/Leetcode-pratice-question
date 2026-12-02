@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0300-longest-increasing-subsequence](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/0300-longest-increasing-subsequence) |
 | [0746-min-cost-climbing-stairs](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/0746-min-cost-climbing-stairs) |
 | [0931-minimum-falling-path-sum](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/0931-minimum-falling-path-sum) |
+| [0994-rotting-oranges](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/0994-rotting-oranges) |
 | [1929-concatenation-of-array](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/1929-concatenation-of-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Binary Search
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0064-minimum-path-sum](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/0064-minimum-path-sum) |
 | [0931-minimum-falling-path-sum](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/0931-minimum-falling-path-sum) |
+| [0994-rotting-oranges](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/0994-rotting-oranges) |
 ## Math
 |  |
 | ------- |
@@ -159,4 +161,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0994-rotting-oranges](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/0994-rotting-oranges) |
 <!---LeetCode Topics End-->
