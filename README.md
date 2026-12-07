@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/0746-min-cost-climbing-stairs) |
 | [0931-minimum-falling-path-sum](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/0931-minimum-falling-path-sum) |
+| [1137-n-th-tribonacci-number](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/1137-n-th-tribonacci-number) |
 ## Matrix
 |  |
 | ------- |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/1137-n-th-tribonacci-number) |
 | [2544-alternating-digit-sum](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/2544-alternating-digit-sum) |
 | [3908-valid-digit-number](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/3908-valid-digit-number) |
 ## Recursion
@@ -90,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/1137-n-th-tribonacci-number) |
 ## String
 |  |
 | ------- |
