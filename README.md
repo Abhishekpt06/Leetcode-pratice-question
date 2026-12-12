@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0136-single-number](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/0136-single-number) |
+| [0189-rotate-array](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/0300-longest-increasing-subsequence) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/0070-climbing-stairs) |
+| [0189-rotate-array](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/0189-rotate-array) |
 | [0509-fibonacci-number](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/1137-n-th-tribonacci-number) |
 | [2544-alternating-digit-sum](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/2544-alternating-digit-sum) |
@@ -137,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0016-3sum-closest](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0189-rotate-array](https://github.com/ap10122006-sys/Leetcode-pratice-question/tree/master/0189-rotate-array) |
 ## Simulation
 |  |
 | ------- |
