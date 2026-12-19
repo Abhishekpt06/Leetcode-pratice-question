@@ -1,5 +1,3 @@
-
-
 class Solution {
     void fun(int[] arr, int target, int index, List<Integer> temp, List<List<Integer>> ans) {
         if (target == 0) {
